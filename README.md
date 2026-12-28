@@ -1,5 +1,9 @@
 # mcp-bench
 
+Made by HasData. To connect our own server, see [MCP clients and integrations](https://hasdata.com/integrations/mcp?utm_source=github&utm_medium=syndication&utm_campaign=mcp-bench).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=mcp-bench) | [API documentation](https://docs.hasdata.com/mcp-server?utm_source=github&utm_medium=syndication&utm_campaign=mcp-bench)
+
 Run the same tool calls against several MCP servers and record what each one returned: success rate, latency, payload size, item and field counts, and the raw error when it failed. One fixture file describes the servers and the tasks, one command runs them, one command turns the results into a markdown table.
 
 It exists because MCP catalogs describe servers and nobody measures them. The fixtures in this repo are the ones behind a series of "Zillow MCP servers compared" articles. Swap the query, add a server, rerun.
