@@ -4,6 +4,10 @@ Run the same tool calls against several MCP servers and record what each one ret
 
 It exists because MCP catalogs describe servers and nobody measures them. The fixtures in this repo are the ones behind a series of "Zillow MCP servers compared" articles. Swap the query, add a server, rerun.
 
+mcp-bench is maintained by the HasData team, and the `hasdata` entries in the fixtures call the hosted HasData MCP server. HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=mcp-bench&utm_content=readme-link) under one key.
+
+[MCP server documentation](https://docs.hasdata.com/mcp-server?utm_source=github&utm_medium=syndication&utm_campaign=mcp-bench&utm_content=readme-link)
+
 ## Install
 
 ```bash
